@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T00:04:54.221Z",
-  "block": 21838979,
+  "updatedAt": "2026-12-17T05:48:58.733Z",
+  "block": 21859711,
   "factory": "0xB39d8759d59592363395E4c66a3d4E4ACc9bc09D",
   "event": "BurnNFTMinted",
   "topic0": "0xd67ccdfa9242c203ed59f133bb981c49f98478f702b1ea2fb54f54afe4966fb4",
