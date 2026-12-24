@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-24T13:51:12.159Z",
-  "block": 22493110,
+  "updatedAt": "2026-12-24T22:54:07.902Z",
+  "block": 22525676,
   "factory": "0xB39d8759d59592363395E4c66a3d4E4ACc9bc09D",
   "event": "BurnNFTMinted",
   "topic0": "0xd67ccdfa9242c203ed59f133bb981c49f98478f702b1ea2fb54f54afe4966fb4",
-  "nft": 18703,
-  "lgnsBurned": 9401820.4256,
-  "ailgnsBurned": 31.779025,
-  "burnValueDai": 9427070.18,
-  "capacityDai": 18879390.11,
+  "nft": 18768,
+  "lgnsBurned": 9468173.2122,
+  "ailgnsBurned": 35.324681,
+  "burnValueDai": 9496743.58,
+  "capacityDai": 19022057.54,
   "modes": {
-    "1": 18647,
-    "3": 56
+    "1": 18711,
+    "3": 57
   },
   "daily": [
     {
@@ -426,8 +426,13 @@
     },
     {
       "date": "2026-12-24",
-      "lgns": 176401.2406,
+      "lgns": 217301.1652,
       "ailgns": 1
+    },
+    {
+      "date": "2026-12-25",
+      "lgns": 25452.862,
+      "ailgns": 3.545656
     }
   ],
   "hourly": [
@@ -9323,7 +9328,52 @@
     },
     {
       "time": "2026-12-24T21",
-      "lgns": 12100,
+      "lgns": 48882.2281,
+      "ailgns": 0
+    },
+    {
+      "time": "2026-12-24T22",
+      "lgns": 400,
+      "ailgns": 0
+    },
+    {
+      "time": "2026-12-24T23",
+      "lgns": 3717.6965,
+      "ailgns": 0
+    },
+    {
+      "time": "2026-12-25T00",
+      "lgns": 3522.862,
+      "ailgns": 0
+    },
+    {
+      "time": "2026-12-25T01",
+      "lgns": 13930,
+      "ailgns": 0
+    },
+    {
+      "time": "2026-12-25T02",
+      "lgns": 2100,
+      "ailgns": 0
+    },
+    {
+      "time": "2026-12-25T03",
+      "lgns": 2100,
+      "ailgns": 0
+    },
+    {
+      "time": "2026-12-25T04",
+      "lgns": 1100,
+      "ailgns": 0
+    },
+    {
+      "time": "2026-12-25T05",
+      "lgns": 2200,
+      "ailgns": 3.545656
+    },
+    {
+      "time": "2026-12-25T06",
+      "lgns": 500,
       "ailgns": 0
     }
   ],
